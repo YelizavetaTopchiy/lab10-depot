@@ -1,0 +1,8 @@
+Topchii_venv/
+__pycache__/
+*.pyc
+.env
+postgres_data/
+.DS_Store
+.idea/
+.vscode/
